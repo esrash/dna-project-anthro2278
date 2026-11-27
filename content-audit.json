@@ -1,0 +1,74 @@
+{
+  "narrative_words": 7504,
+  "activity_and_worked_answer_words": 1621,
+  "total_excluding_references_navigation_repeated_previews": 9125,
+  "core_activity_minutes": 16,
+  "timed_with_readers": false,
+  "pages": [
+    {
+      "page": "index.html",
+      "narrative_words": 307,
+      "activity_words": 0
+    },
+    {
+      "page": "science.html",
+      "narrative_words": 272,
+      "activity_words": 0
+    },
+    {
+      "page": "identity.html",
+      "narrative_words": 323,
+      "activity_words": 0
+    },
+    {
+      "page": "estimates.html",
+      "narrative_words": 971,
+      "activity_words": 236
+    },
+    {
+      "page": "family-evidence.html",
+      "narrative_words": 465,
+      "activity_words": 193
+    },
+    {
+      "page": "stories.html",
+      "narrative_words": 798,
+      "activity_words": 159
+    },
+    {
+      "page": "belonging.html",
+      "narrative_words": 948,
+      "activity_words": 236
+    },
+    {
+      "page": "histories.html",
+      "narrative_words": 947,
+      "activity_words": 195
+    },
+    {
+      "page": "marketing.html",
+      "narrative_words": 882,
+      "activity_words": 206
+    },
+    {
+      "page": "evidence.html",
+      "narrative_words": 557,
+      "activity_words": 166
+    },
+    {
+      "page": "course.html",
+      "narrative_words": 465,
+      "activity_words": 0
+    },
+    {
+      "page": "reflection.html",
+      "narrative_words": 320,
+      "activity_words": 0
+    },
+    {
+      "page": "conclusion.html",
+      "narrative_words": 249,
+      "activity_words": 230
+    }
+  ]
+}
